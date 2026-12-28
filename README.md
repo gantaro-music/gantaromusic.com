@@ -21,7 +21,7 @@ Plain HTML and CSS, with one small script for the song search. No build step her
 
 The header, the footer and the menu in both are the same on every page: Home, Find a song, Music, About, Contact. Change them in all six files. In `404.html` every link starts with `/`.
 
-Pages load `styles.css?v=3`. After a change to the styles, raise that number in all six files so that browsers fetch the new one.
+Pages load `styles.css?v=4`. After a change to the styles, raise that number in all six files so that browsers fetch the new one.
 
 ## Add an album
 1. Save the cover as a square JPG, 800 px, in `images/`.
