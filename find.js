@@ -23,6 +23,10 @@
   function link(href, text, cls, label) { var a = el('a', cls, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; if (label) a.setAttribute('aria-label', label); return a; }
   function play(s) { return s.st ? STREAM + s.st : YT + s.yt; } // streaming first: it pays, YouTube doesn't
 
+  // Songs on streaming come first in the search. Holiday songs do so only from December 1 to January 7.
+  var now = new Date(), season = now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() < 8), holiday = C.genres.indexOf('Holiday');
+  function last(s) { return s.st && (season || s.g.indexOf(holiday) < 0) ? 0 : 1; }
+
   var shown = songs;
 
   /* Surprise me: the button always holds a random song from the songs that are showing. */
@@ -78,7 +82,7 @@
     var rank = function (s) { return !words.length ? 0 : s.key === whole ? 0 : s.key.indexOf(whole) === 0 ? 1 : words.every(function (w) { return w(s.t); }) ? 2 : 3; };
     var az = sort.value === 'az'; // otherwise songs on streaming come first, then best match, then newest
     found = found.map(function (s) { return [rank(s), s]; }).sort(function (a, b) {
-      return az ? a[0] - b[0] || a[1].key.localeCompare(b[1].key) : !a[1].st - !b[1].st || a[0] - b[0] || a[1].i - b[1].i;
+      return az ? a[0] - b[0] || a[1].key.localeCompare(b[1].key) : last(a[1]) - last(b[1]) || a[0] - b[0] || a[1].i - b[1].i;
     }).map(function (x) { return x[1]; });
     shown = found; upto = STEP; paint(0); draw();
     var any = q.value || genre.value || list.value || stream.checked;

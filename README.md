@@ -9,7 +9,7 @@ Plain HTML and CSS, with one small script for the song search. No build step her
 ## Files
 - `index.html` Home: introduction with the search box and Surprise me, the five newest albums, six featured songs, styles, listen and follow links
 - `find.html` Find a song: search by title, genre and playlist
-- `find.js` The search and Surprise me. Songs with a streaming page come first, and the pictures and Surprise me open that page. The rest open YouTube
+- `find.js` The search and Surprise me. Songs with a streaming page come first (holiday songs only from December 1 to January 7, by the date), and the pictures and Surprise me open that page. The rest open YouTube
 - `songs.js` The list of songs. It is made from the song sheet and the YouTube playlists: don't edit it by hand, except to take out one song's line in a hurry
 - `music.html` Albums with track lists, singles, YouTube genre playlists
 - `about.html` Bio, how a song gets made, credits, and Contact at the bottom
