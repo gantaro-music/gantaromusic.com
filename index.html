@@ -16,12 +16,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gloock&display=swap">
-<link rel="stylesheet" href="styles.css?v=5">
+<link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body class="home">
 <header class="top"><div class="wrap">
   <a href="index.html" aria-label="Gantaro home"><img src="images/gantaro-logo-small.png" width="360" height="109" alt="Gantaro"></a>
-  <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="find.html">Find a song</a><a href="music.html">Music</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="find.html">Find a song</a><a href="music.html">Music</a><a href="about.html">About</a></nav>
 </div></header>
 <main>
 <section class="hero">
@@ -43,6 +43,18 @@
   </div>
 </section>
 
+<section class="albums now"><div class="wrap">
+  <div class="head"><h2>Now on Spotify and Apple Music</h2><a href="music.html">Track lists</a></div>
+  <!-- NEWEST ALBUMS: five, newest first. Each links to its own streaming page. -->
+  <ul class="row">
+    <li><a class="cover" href="https://release.landr.com/059442684477"><img src="images/new-year-vol-1.jpg" width="640" height="640" alt="A painted winter sunrise over Mount Fuji, a torii gate and a snowy village"><b>Gantaro's New Year, Vol. 1</b><span>8 songs</span></a></li>
+    <li><a class="cover" href="https://release.landr.com/059442602891"><img src="images/christmas-vol-1.jpg" width="640" height="640" alt="A lit vending machine with a wreath and a small Christmas tree beside snowy rice fields at dusk"><b>Gantaro's Christmas Across Genres, Vol. 1</b><span>12 songs</span></a></li>
+    <li><a class="cover" href="https://release.landr.com/059442603324"><img src="images/christmas-vol-2.jpg" width="640" height="640" alt="A strawberry Christmas cake on a cafe table with Tokyo Tower through a rainy window"><b>Gantaro's Christmas Across Genres, Vol. 2</b><span>11 songs</span></a></li>
+    <li><a class="cover" href="https://release.landr.com/059442611329"><img src="images/navidad-con-sabor-vol-1.jpg" width="640" height="640" alt="A couple dancing on a beach at night beside a guitarist and Santa in a deck chair"><b>Navidad con Sabor, Vol. 1</b><span>5 songs</span></a></li>
+    <li><a class="cover" href="https://release.landr.com/059442586375"><img src="images/chibis-christmas-vol-1.jpg" width="640" height="640" alt="A panda and a rabbit in Christmas sweaters dancing under a disco ball"><b>Chibi's Christmas, Vol. 1</b><span>6 songs</span></a></li>
+  </ul>
+</div></section>
+
 <section class="styles"><div class="wrap">
   <div class="head"><h2>From funk to a farmer's hip</h2><a href="find.html">Find more songs</a></div>
   <!-- FEATURED: six songs, all the same size. Swap one by changing its <li>. The first is a New Year song: change it after the holidays. -->
@@ -51,7 +63,7 @@
     <li><a class="cover" href="https://youtu.be/d7lXFy79qLw"><img src="images/my-hip.jpg" width="800" height="800" loading="lazy" alt="A smiling farmer in a rocking chair on a porch beside an old radio"><b>My Hip Picks Up the Farm Report</b><span>Bluegrass</span></a><p class="also"><a href="https://youtu.be/d7lXFy79qLw" aria-label="My Hip Picks Up the Farm Report on YouTube">YouTube</a></p></li>
     <li><a class="cover" href="https://release.landr.com/059442494441"><img src="images/pastel.jpg" width="800" height="800" loading="lazy" alt="A pink-haired girl among stars, mirrors and glass towers"><b>パステルカラーの夢のすきま</b><span>J-pop</span></a><p class="also"><a href="https://release.landr.com/059442494441" aria-label="パステルカラーの夢のすきま on streaming">Streaming</a><a href="https://youtu.be/OwF_yFJKUCg" aria-label="パステルカラーの夢のすきま on YouTube">YouTube</a></p></li>
     <li><a class="cover" href="https://youtu.be/4fGXRZlWCAk"><img src="images/turn-it-up.jpg" width="800" height="800" loading="lazy" alt="A funk singer leading a street party in front of a sunburst sky"><b>Turn It Up and Let It Ride</b><span>Funk</span></a><p class="also"><a href="https://youtu.be/4fGXRZlWCAk" aria-label="Turn It Up and Let It Ride on YouTube">YouTube</a></p></li>
-    <li><a class="cover" href="https://youtu.be/ZKHUhG7Oarc"><img src="images/gitana-mia-800.jpg" width="800" height="800" loading="lazy" alt="A woman with a red flower in her hair on a moonlit terrace"><b>Gitana Mía</b><span>Flamenco</span></a><p class="also"><a href="https://youtu.be/ZKHUhG7Oarc" aria-label="Gitana Mía on YouTube">YouTube</a></p></li>
+    <li><a class="cover" href="https://youtu.be/PyEuK7MuhHk"><img src="images/gitana-mia-800.jpg" width="800" height="800" loading="lazy" alt="A woman with a red flower in her hair on a moonlit terrace"><b>Gitana Mía</b><span>Flamenco</span></a><p class="also"><a href="https://youtu.be/PyEuK7MuhHk" aria-label="Gitana Mía on YouTube">YouTube</a></p></li>
     <li><a class="cover" href="https://youtu.be/GlCg5jfUj48"><img src="images/pandamonium.jpg" width="800" height="800" loading="lazy" alt="A panda DJ with headphones in front of a festival crowd"><b>Pandamonium</b><span>Big room EDM</span></a><p class="also"><a href="https://youtu.be/GlCg5jfUj48" aria-label="Pandamonium on YouTube">YouTube</a></p></li>
   </ul>
 </div></section>
@@ -92,17 +104,6 @@
   </div>
 </div></section>
 
-<section class="albums"><div class="wrap">
-  <div class="head"><h2>New for the holidays</h2><a href="music.html">Track lists</a></div>
-  <ul class="wall">
-    <li><a class="cover" href="https://release.landr.com/059442684477"><img src="images/new-year-vol-1.jpg" width="640" height="640" alt="A painted winter sunrise over Mount Fuji, a torii gate and a snowy village"><b>Gantaro's New Year, Vol. 1</b><span>8 songs</span></a></li>
-    <li><a class="cover" href="https://release.landr.com/059442602891"><img src="images/christmas-vol-1.jpg" width="640" height="640" alt="A lit vending machine with a wreath and a small Christmas tree beside snowy rice fields at dusk"><b>Gantaro's Christmas Across Genres, Vol. 1</b><span>12 songs</span></a></li>
-    <li><a class="cover" href="https://release.landr.com/059442603324"><img src="images/christmas-vol-2.jpg" width="640" height="640" alt="A strawberry Christmas cake on a cafe table with Tokyo Tower through a rainy window"><b>Gantaro's Christmas Across Genres, Vol. 2</b><span>11 songs</span></a></li>
-    <li><a class="cover" href="https://release.landr.com/059442611329"><img src="images/navidad-con-sabor-vol-1.jpg" width="640" height="640" alt="A couple dancing on a beach at night beside a guitarist and Santa in a deck chair"><b>Navidad con Sabor, Vol. 1</b><span>5 songs</span></a></li>
-    <li><a class="cover" href="https://release.landr.com/059442586375"><img src="images/chibis-christmas-vol-1.jpg" width="640" height="640" alt="A panda and a rabbit in Christmas sweaters dancing under a disco ball"><b>Chibi's Christmas, Vol. 1</b><span>6 songs</span></a></li>
-  </ul>
-</div></section>
-
 <section class="listen"><div class="wrap">
   <div>
     <h2>Listen</h2>
@@ -125,7 +126,7 @@
 
 </main>
 <footer><div class="wrap">
-  <nav aria-label="Bottom"><a href="index.html" aria-current="page">Home</a><a href="find.html">Find a song</a><a href="music.html">Music</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <nav aria-label="Bottom"><a href="index.html" aria-current="page">Home</a><a href="find.html">Find a song</a><a href="music.html">Music</a><a href="about.html">About</a></nav>
   <p>&copy; 2026 Gantaro Music. Songs by Thomas Wesley Gantz (ASCAP).</p>
   <ul class="links">
     <li><a href="https://www.youtube.com/@GantaroMusic">YouTube</a></li>

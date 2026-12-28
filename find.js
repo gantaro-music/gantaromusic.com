@@ -21,7 +21,7 @@
   function has(hay, w) { return hay.indexOf(' ' + w) > -1 || (/[^\u0000-\u024f]/.test(w) && hay.indexOf(w) > -1); }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
   function link(href, text, cls, label) { var a = el('a', cls, text); a.href = href; a.target = '_blank'; a.rel = 'noopener'; if (label) a.setAttribute('aria-label', label); return a; }
-  function play(s) { return s.yt ? YT + s.yt : STREAM + s.st; }
+  function play(s) { return s.st ? STREAM + s.st : YT + s.yt; } // streaming first: it pays, YouTube doesn't
 
   var shown = songs;
 
@@ -35,8 +35,8 @@
   }
   function say(s, lead) {
     said.textContent = '';
-    said.append(lead + ' ', link(play(s), s.title, '', ''), s.style ? ', ' + s.style + '.' : '.');
-    if (s.st && s.yt) said.append(' ', link(STREAM + s.st, 'It is on streaming too', ''), '.');
+    said.append(lead + ' ', link(play(s), s.title, '', ''), (s.style ? ', ' + s.style : '') + (s.st && s.albums.length ? ', on ' + s.albums[0] : '') + '. ');
+    if (s.st && s.yt) said.append(link(YT + s.yt, 'Hear it on YouTube', ''), '.');
   }
   if (sb) sb.addEventListener('click', function () { var s = next; setTimeout(function () { say(s, 'You got'); draw(); }, 50); });
 
@@ -76,9 +76,9 @@
       return (gi < 0 || s.g.indexOf(gi) > -1) && (pi < 0 || s.p.indexOf(pi) > -1) && (!stream.checked || s.st) && words.every(function (w) { return w(s.all); });
     });
     var rank = function (s) { return !words.length ? 0 : s.key === whole ? 0 : s.key.indexOf(whole) === 0 ? 1 : words.every(function (w) { return w(s.t); }) ? 2 : 3; };
-    var az = sort.value === 'az';
+    var az = sort.value === 'az'; // otherwise songs on streaming come first, then best match, then newest
     found = found.map(function (s) { return [rank(s), s]; }).sort(function (a, b) {
-      return a[0] - b[0] || (az ? a[1].key.localeCompare(b[1].key) : a[1].i - b[1].i);
+      return az ? a[0] - b[0] || a[1].key.localeCompare(b[1].key) : !b[1].st - !a[1].st || a[0] - b[0] || a[1].i - b[1].i;
     }).map(function (x) { return x[1]; });
     shown = found; upto = STEP; paint(0); draw();
     var any = q.value || genre.value || list.value || stream.checked;

@@ -788,7 +788,6 @@ window.CATALOG={"genres":["Flamenco","Salsa","Latin","Jazz and Swing","Blues","F
 ["Mojo's Cosmic Journey","Japanese","gQaz5zvxAhc","",[15],[8],[],"3:07",""],
 ["Ten-chan","Japanese","DVfAij4hQ24","",[15],[8],[],"3:12",""],
 ["Hellfire Reborn","Metal","3fxoXMVMddE","",[13],[6],[],"3:01","Heavy"],
-["Gitana Mía","Flamenco","ZKHUhG7Oarc","",[0],[0],[],"2:30",""],
 ["Alma Flamenca","Flamenco","aGV2pfPRzbk","",[0],[0],[],"3:28",""],
 ["Carnaval de emoções","samba brasileiro em português","7R127FoC4z8","",[2],[2],[],"2:47",""],
 ["Whispers of Love","bossa nova in English","MRsf1LOW4iQ","",[2,22],[2],[],"3:41","Chill"],

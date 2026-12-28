@@ -7,26 +7,26 @@ Plain HTML and CSS, with one small script for the song search. No build step her
 **Everything in this repository is public.** Never commit notes, unreleased songs, passwords or personal details.
 
 ## Files
-- `index.html` Home: introduction with the search box and Surprise me, six featured songs, styles, five albums, listen and follow links
+- `index.html` Home: introduction with the search box and Surprise me, the five newest albums, six featured songs, styles, listen and follow links
 - `find.html` Find a song: search by title, genre and playlist
-- `find.js` The search and Surprise me
+- `find.js` The search and Surprise me. Songs with a streaming page come first, and the pictures and Surprise me open that page. The rest open YouTube
 - `songs.js` The list of songs. It is made from the song sheet and the YouTube playlists: don't edit it by hand, except to take out one song's line in a hurry
 - `music.html` Albums with track lists, singles, YouTube genre playlists
-- `about.html` Bio and credits
-- `contact.html` Email and links
+- `about.html` Bio, how a song gets made, credits, and Contact at the bottom
+- `contact.html` Only sends old links on to `about.html#contact`
 - `404.html` Page not found
 - `styles.css` All styles. Colours are variables at the top
 - `images/` Logo, covers (square JPG, 640 to 800 px), the glowing notes (`notes-*.jpg`), the treble clef (`clef.webp`) and the picture shown when the site is shared (`gantaro-share.jpg`)
 - `robots.txt`, `sitemap.xml`, `favicon.svg`
 
-The header, the footer and the menu in both are the same on every page: Home, Find a song, Music, About, Contact. Change them in all six files. In `404.html` every link starts with `/`.
+The header, the footer and the menu in both are the same on every page: Home, Find a song, Music, About. Change them in all five files (not `contact.html`). In `404.html` every link starts with `/`.
 
-Pages load `styles.css?v=5`. After a change to the styles, raise that number in all six files so that browsers fetch the new one.
+Pages load `styles.css?v=6`. After a change to the styles, raise that number in all five files so that browsers fetch the new one.
 
 ## Add an album
 1. Save the cover as a square JPG, 800 px, in `images/`.
 2. `music.html`: copy an `<article class="album">` block to the top of the list. Set the cover, alt text, title, line, month, tracks and link.
-3. `index.html`: add it as the first `<li>` in `<ul class="wall">` and remove the oldest. The wall holds five; the first is shown large.
+3. `index.html`: add it as the first `<li>` in `<ul class="row">` (Now on Spotify and Apple Music) and remove the oldest. The row holds five. Check that its streaming page offers both.
 4. Update the counts in the intro line of `music.html`.
 
 ## Change a featured song or a single
