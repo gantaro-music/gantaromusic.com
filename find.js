@@ -78,7 +78,7 @@
     var rank = function (s) { return !words.length ? 0 : s.key === whole ? 0 : s.key.indexOf(whole) === 0 ? 1 : words.every(function (w) { return w(s.t); }) ? 2 : 3; };
     var az = sort.value === 'az'; // otherwise songs on streaming come first, then best match, then newest
     found = found.map(function (s) { return [rank(s), s]; }).sort(function (a, b) {
-      return az ? a[0] - b[0] || a[1].key.localeCompare(b[1].key) : !b[1].st - !a[1].st || a[0] - b[0] || a[1].i - b[1].i;
+      return az ? a[0] - b[0] || a[1].key.localeCompare(b[1].key) : !a[1].st - !b[1].st || a[0] - b[0] || a[1].i - b[1].i;
     }).map(function (x) { return x[1]; });
     shown = found; upto = STEP; paint(0); draw();
     var any = q.value || genre.value || list.value || stream.checked;

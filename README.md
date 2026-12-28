@@ -21,7 +21,7 @@ Plain HTML and CSS, with one small script for the song search. No build step her
 
 The header, the footer and the menu in both are the same on every page: Home, Find a song, Music, About. Change them in all five files (not `contact.html`). In `404.html` every link starts with `/`.
 
-Pages load `styles.css?v=6`. After a change to the styles, raise that number in all five files so that browsers fetch the new one.
+Pages load `styles.css?v=6`. After a change to the styles, raise that number in all five files so that browsers fetch the new one. `index.html` and `find.html` load `find.js` and `songs.js` with a number too: raise it there after a change to either.
 
 ## Add an album
 1. Save the cover as a square JPG, 800 px, in `images/`.
