@@ -2,21 +2,26 @@
 
 The website of Gantaro, the artist name of songwriter Thomas Wesley Gantz (ASCAP). Label and publisher: Gantaro Music.
 
-Plain HTML and CSS. No build step and no scripts: the files here are what GitHub Pages serves, from the `main` branch, folder `/ (root)`.
+Plain HTML and CSS, with one small script for the song search. No build step here: the files are what GitHub Pages serves, from the `main` branch, folder `/ (root)`.
 
 **Everything in this repository is public.** Never commit notes, unreleased songs, passwords or personal details.
 
 ## Files
-- `index.html` Home: introduction, listen and follow links, five albums, five singles
+- `index.html` Home: introduction with the search box and Surprise me, six featured songs, styles, five albums, listen and follow links
+- `find.html` Find a song: search by title, genre and playlist
+- `find.js` The search and Surprise me
+- `songs.js` The list of songs. It is made from the song sheet and the YouTube playlists: don't edit it by hand, except to take out one song's line in a hurry
 - `music.html` Albums with track lists, singles, YouTube genre playlists
 - `about.html` Bio and credits
 - `contact.html` Email and links
 - `404.html` Page not found
 - `styles.css` All styles. Colours are variables at the top
-- `images/` Logo and covers (square JPG, 640 to 800 px)
+- `images/` Logo, covers (square JPG, 640 to 800 px), the glowing notes (`notes-*.jpg`), the treble clef (`clef.webp`) and the picture shown when the site is shared (`gantaro-share.jpg`)
 - `robots.txt`, `sitemap.xml`, `favicon.svg`
 
-The header and footer are the same on every page. Change them in all five files.
+The header, the footer and the menu in both are the same on every page: Home, Find a song, Music, About, Contact. Change them in all six files. In `404.html` every link starts with `/`.
+
+Pages load `styles.css?v=2`. After a change to the styles, raise that number in all six files so that browsers fetch the new one.
 
 ## Add an album
 1. Save the cover as a square JPG, 800 px, in `images/`.
@@ -24,8 +29,12 @@ The header and footer are the same on every page. Change them in all five files.
 3. `index.html`: add it as the first `<li>` in `<ul class="wall">` and remove the oldest. The wall holds five; the first is shown large.
 4. Update the counts in the intro line of `music.html`.
 
-## Add a single
-Change the same `<li>` in `<ul class="five">` in both `index.html` and `music.html`. The row holds five.
+## Change a featured song or a single
+- Home page: the six featured songs are in `<ul class="six">`, all the same size. Swap one by changing its `<li>`: links, picture, title and style. Ten Little Seconds is a New Year song, so swap it after the holidays.
+- `music.html`: the singles are in `<ul class="six">`. The sixth tile leads to the search.
+
+## Leave a song out
+Take its line out of `songs.js` (one song per line). It is then gone from the search and from Surprise me. To keep it out for good, it also goes on the hide list used when the song list is made again.
 
 ## Rules
 - The artist name is always Gantaro.
@@ -34,4 +43,4 @@ Change the same `<li>` in `<ul class="five">` in both `index.html` and `music.ht
 - Gitana Mía, Turn It Up and Let It Ride, My Hip Picks Up the Farm Report and Pandamonium link to YouTube.
 - No links to other projects of the songwriter unless he asks.
 - Plain punctuation in titles, no decorative symbols.
-- Show the songwriter a change before it goes live.
+- After a change, open every page on a phone width too.

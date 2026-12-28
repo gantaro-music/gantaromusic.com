@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find a song | Gantaro</title>
+<meta name="description" content="Search more than 700 original songs by Gantaro by title, genre or playlist, and hear them on YouTube or your streaming service.">
+<link rel="canonical" href="https://gantaromusic.com/find.html">
+<meta property="og:title" content="Find a song | Gantaro">
+<meta property="og:description" content="Search more than 700 original songs by Gantaro by title, genre or playlist, and hear them on YouTube or your streaming service.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gantaromusic.com/find.html">
+<meta property="og:image" content="https://gantaromusic.com/images/gantaro-share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gloock&display=swap">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body class="plain">
+<header class="top"><div class="wrap">
+  <a href="index.html" aria-label="Gantaro home"><img src="images/gantaro-logo-small.png" width="360" height="109" alt="Gantaro"></a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="find.html" aria-current="page">Find a song</a><a href="music.html">Music</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main>
+<section class="intro finder"><div class="wrap">
+  <h1>Find a song</h1>
+  <p>Search by title, style or playlist. Songs on streaming show that button first, and the rest play on YouTube.</p>
+  <form id="find" role="search">
+    <div class="ask">
+      <label class="sr" for="q">Title or style</label>
+      <input id="q" name="q" type="search" placeholder="Title or style" autocomplete="off" enterkeyhint="search">
+      <a class="btn" data-surprise href="https://www.youtube.com/playlist?list=PL7zt7Pnk02YYk7QFwsacxzPjBivsrOoqB" target="_blank" rel="noopener">Surprise me</a>
+    </div>
+    <div class="picks">
+      <label>Genre<select id="genre" name="genre"><option value="">All genres</option></select></label>
+      <label>Playlist<select id="playlist" name="playlist"><option value="">All playlists</option></select></label>
+      <label>Order<select id="sort" name="sort"><option value="">Newest first</option><option value="az">A to Z</option></select></label>
+      <label class="tick"><input type="checkbox" id="stream" name="stream" value="1"> On streaming only</label>
+    </div>
+  </form>
+  <p class="picked" data-picked role="status"></p>
+</div></section>
+<section class="results"><div class="wrap">
+  <div class="found"><p id="count" role="status">Loading the songs</p><a id="open" hidden>Open this playlist on YouTube</a><button type="button" id="clear" hidden>Clear the search</button></div>
+  <ul id="songs"></ul>
+  <button type="button" class="btn line" id="more" hidden>Show more songs</button>
+  <noscript><p>The search needs JavaScript. You can also hear <a href="https://www.youtube.com/playlist?list=PL7zt7Pnk02YYk7QFwsacxzPjBivsrOoqB">all the songs on YouTube</a>.</p></noscript>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <nav aria-label="Bottom"><a href="index.html">Home</a><a href="find.html" aria-current="page">Find a song</a><a href="music.html">Music</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <p>&copy; 2026 Gantaro Music. Songs by Thomas Wesley Gantz (ASCAP).</p>
+  <ul class="links">
+    <li><a href="https://www.youtube.com/@GantaroMusic">YouTube</a></li>
+    <li><a href="https://open.spotify.com/artist/0t9gqtrXdb04y9soX9yabU">Spotify</a></li>
+    <li><a href="https://music.apple.com/us/artist/gantaro/1759630429">Apple Music</a></li>
+    <li><a href="https://music.youtube.com/channel/UCSy3OqR07p5M-cxgQ5yaZGQ">YouTube Music</a></li>
+    <li><a href="https://instagram.com/gantaro.music">Instagram</a></li>
+    <li><a href="https://tiktok.com/@gantaromusic">TikTok</a></li>
+    <li><a href="https://x.com/GantaroMusic">X</a></li>
+  </ul>
+</div></footer>
+<script src="songs.js" defer></script>
+<script src="find.js" defer></script>
+</body>
+</html>

@@ -10,23 +10,24 @@
 <meta property="og:description" content="Albums, singles and genre playlists by Gantaro, with track lists and links to listen.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://gantaromusic.com/music.html">
-<meta property="og:image" content="https://gantaromusic.com/images/gitana-mia.jpg">
+<meta property="og:image" content="https://gantaromusic.com/images/gantaro-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gloock&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body class="plain">
 <header class="top"><div class="wrap">
   <a href="index.html" aria-label="Gantaro home"><img src="images/gantaro-logo-small.png" width="360" height="109" alt="Gantaro"></a>
-  <nav aria-label="Main"><a href="music.html" aria-current=page>Music</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="find.html">Find a song</a><a href="music.html" aria-current="page">Music</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main>
 <section class="intro"><div class="wrap">
   <h1>Music</h1>
   <p>Five holiday albums, five singles, and a playlist for every style.</p>
+  <p class="btns"><a class="btn" href="find.html">Find any of 700+ songs</a></p>
 </div></section>
 
 <!-- ALBUMS: newest first. Copy one <article class="album"> block to add an album. -->
@@ -132,18 +133,19 @@
 <!-- SINGLES -->
 <section class="styles"><div class="wrap">
   <div class="head"><h2>Singles</h2></div>
-  <ul class="five">
-    <li><a class="cover" href="https://youtu.be/ZKHUhG7Oarc"><img src="images/gitana-mia-800.jpg" width="800" height="800" loading="lazy" alt="A woman with a red flower in her hair on a moonlit terrace"><b>Gitana Mía</b><span>Flamenco</span></a></li>
-    <li><a class="cover" href="https://youtu.be/d7lXFy79qLw"><img src="images/my-hip.jpg" width="800" height="800" loading="lazy" alt="A smiling farmer in a rocking chair on a porch beside an old radio"><b>My Hip Picks Up the Farm Report</b><span>Bluegrass</span></a></li>
-    <li><a class="cover" href="https://youtu.be/4fGXRZlWCAk"><img src="images/turn-it-up.jpg" width="800" height="800" loading="lazy" alt="A funk singer leading a street party in front of a sunburst sky"><b>Turn It Up and Let It Ride</b><span>Funk</span></a></li>
-    <li><a class="cover" href="https://youtu.be/GlCg5jfUj48"><img src="images/pandamonium.jpg" width="800" height="800" loading="lazy" alt="A panda DJ with headphones in front of a festival crowd"><b>Pandamonium</b><span>Big room EDM</span></a></li>
-    <li><a class="cover" href="https://release.landr.com/059442494441"><img src="images/pastel.jpg" width="800" height="800" loading="lazy" alt="A pink-haired girl among stars, mirrors and glass towers"><b>パステルカラーの夢のすきま</b><span>In Japanese</span></a></li>
+  <ul class="six">
+    <li><a class="cover" href="https://youtu.be/4fGXRZlWCAk"><img src="images/turn-it-up.jpg" width="800" height="800" loading="lazy" alt="A funk singer leading a street party in front of a sunburst sky"><b>Turn It Up and Let It Ride</b><span>Funk</span></a><p class="also"><a href="https://youtu.be/4fGXRZlWCAk" aria-label="Turn It Up and Let It Ride on YouTube">YouTube</a></p></li>
+    <li><a class="cover" href="https://youtu.be/d7lXFy79qLw"><img src="images/my-hip.jpg" width="800" height="800" loading="lazy" alt="A smiling farmer in a rocking chair on a porch beside an old radio"><b>My Hip Picks Up the Farm Report</b><span>Bluegrass</span></a><p class="also"><a href="https://youtu.be/d7lXFy79qLw" aria-label="My Hip Picks Up the Farm Report on YouTube">YouTube</a></p></li>
+    <li><a class="cover" href="https://youtu.be/ZKHUhG7Oarc"><img src="images/gitana-mia-800.jpg" width="800" height="800" loading="lazy" alt="A woman with a red flower in her hair on a moonlit terrace"><b>Gitana Mía</b><span>Flamenco</span></a><p class="also"><a href="https://youtu.be/ZKHUhG7Oarc" aria-label="Gitana Mía on YouTube">YouTube</a></p></li>
+    <li><a class="cover" href="https://youtu.be/GlCg5jfUj48"><img src="images/pandamonium.jpg" width="800" height="800" loading="lazy" alt="A panda DJ with headphones in front of a festival crowd"><b>Pandamonium</b><span>Big room EDM</span></a><p class="also"><a href="https://youtu.be/GlCg5jfUj48" aria-label="Pandamonium on YouTube">YouTube</a></p></li>
+    <li><a class="cover" href="https://release.landr.com/059442494441"><img src="images/pastel.jpg" width="800" height="800" loading="lazy" alt="A pink-haired girl among stars, mirrors and glass towers"><b>パステルカラーの夢のすきま</b><span>J-pop</span></a><p class="also"><a href="https://release.landr.com/059442494441" aria-label="パステルカラーの夢のすきま on streaming">Streaming</a><a href="https://youtu.be/OwF_yFJKUCg" aria-label="パステルカラーの夢のすきま on YouTube">YouTube</a></p></li>
+    <li><a class="cover more" href="find.html"><span class="art"><img src="images/clef.webp" width="680" height="680" loading="lazy" alt=""></span><b>700+ more songs</b><span>Find one by title or style</span></a></li>
   </ul>
 </div></section>
 
 <!-- PLAYLISTS on the @GantaroMusic YouTube channel -->
 <section class="genres"><div class="wrap">
-  <h2>Pick a style</h2>
+  <h2>YouTube playlists</h2>
   <p>Each one opens a YouTube playlist, or start with <a href="https://www.youtube.com/playlist?list=PL7zt7Pnk02YYk7QFwsacxzPjBivsrOoqB" style="color:inherit">all the songs</a>.</p>
   <ul>
     <li><a href="https://www.youtube.com/playlist?list=PL7zt7Pnk02YYWZJl-E9ogHZwPtto_ADYC">Flamenco</a></li>
@@ -164,10 +166,12 @@
     <li><a href="https://www.youtube.com/playlist?list=PL7zt7Pnk02YYyzvS8B1Gt1f-_U0hbj0Fv">Experimental</a></li>
     <li><a href="https://www.youtube.com/playlist?list=PL7zt7Pnk02YbsL3n3zaYzGsyioyTd_6r1">Chibi the Panda and Friends</a></li>
     <li><a href="https://www.youtube.com/playlist?list=PL7zt7Pnk02YbEGNVyGVuFWKbkiV8aLS48">Christmas to New Year</a></li>
+    <li><a href="https://www.youtube.com/playlist?list=PLDpJStw0R1Rg">Halloween and Día de Muertos</a></li>
   </ul>
 </div></section>
 </main>
 <footer><div class="wrap">
+  <nav aria-label="Bottom"><a href="index.html">Home</a><a href="find.html">Find a song</a><a href="music.html" aria-current="page">Music</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
   <p>&copy; 2026 Gantaro Music. Songs by Thomas Wesley Gantz (ASCAP).</p>
   <ul class="links">
     <li><a href="https://www.youtube.com/@GantaroMusic">YouTube</a></li>
